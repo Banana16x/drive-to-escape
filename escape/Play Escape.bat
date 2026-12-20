@@ -1,3 +1,9 @@
 @echo off
-rem Runs the game directly (no editor).
-start "" "C:\Users\7800X3D\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\Godot_v4.7.2-stable_win64.exe" --path "%~dp0."
+rem Runs the Godot prototype directly (no editor). Needs Godot 4.7 on your PATH.
+where godot >nul 2>nul
+if errorlevel 1 (
+  echo Godot was not found. Install Godot 4.7, then run this again.
+  pause
+  exit /b 1
+)
+start "" godot --path "%~dp0."
