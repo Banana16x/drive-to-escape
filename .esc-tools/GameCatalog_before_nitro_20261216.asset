@@ -1,0 +1,1028 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee5a6d1d9d4dfbc46b509156f6e4f28c, type: 3}
+  m_Name: GameCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Escape.GameCatalog
+  vehicles:
+  - Id: racer
+    Name: Street Racer
+    Blurb: Your trusty getaway car.
+    Model: 0
+    Price: 0
+    Rarity: 0
+    Speed: 1
+    Accel: 1
+    Handling: 1
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 0
+    Engine: 0
+    Ability: 0
+  - Id: hatch
+    Name: Hatchback
+    Blurb: 'Small and nimble: slips through gaps.'
+    Model: 16
+    Price: 300
+    Rarity: 0
+    Speed: 0.97
+    Accel: 1
+    Handling: 1.15
+    Mass: 1.1
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 0
+    Engine: 0
+    Ability: 0
+  - Id: muscle
+    Name: Muscle
+    Blurb: Faster, heavier, a bit loose in corners.
+    Model: 5
+    Price: 800
+    Rarity: 0
+    Speed: 1.1
+    Accel: 1.15
+    Handling: 0.92
+    Mass: 1.6
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 2
+    Engine: 0
+    Ability: 0
+  - Id: pickup
+    Name: Pickup Truck
+    Blurb: 'Tough and heavy: shoves police aside.'
+    Model: 14
+    Price: 900
+    Rarity: 0
+    Speed: 1.02
+    Accel: 1.1
+    Handling: 0.95
+    Mass: 1.9
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 4
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 1
+    Engine: 1
+    Ability: 0
+  - Id: suv
+    Name: SUV
+    Blurb: Big, sturdy, and quicker than it looks.
+    Model: 15
+    Price: 1400
+    Rarity: 0
+    Speed: 1.05
+    Accel: 1
+    Handling: 1
+    Mass: 2
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 4
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 0
+    Engine: 1
+    Ability: 0
+  - Id: interceptor
+    Name: Interceptor
+    Blurb: Top speed and sharp handling.
+    Model: 0
+    Price: 2000
+    Rarity: 1
+    Speed: 1.25
+    Accel: 1.25
+    Handling: 1.1
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 3
+    Engine: 0
+    Ability: 0
+  - Id: cruiser
+    Name: Police Cruiser
+    Blurb: A stolen cop car. Fast, with lights and all.
+    Model: 2
+    Price: 3000
+    Rarity: 1
+    Speed: 1.15
+    Accel: 1.15
+    Handling: 1.05
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 4
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 0
+    Engine: 0
+    Ability: 0
+  - Id: bulldozer
+    Name: Bulldozer
+    Blurb: Slow, but police cars it hits are wrecked.
+    Model: 6
+    Price: 3500
+    Rarity: 1
+    Speed: 0.85
+    Accel: 0.9
+    Handling: 0.85
+    Mass: 4
+    Bulldozer: 1
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 5
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 0
+    Engine: 1
+    Ability: 0
+  - Id: bus
+    Name: City Bus
+    Blurb: Slow to turn, but it takes a beating.
+    Model: 17
+    Price: 6000
+    Rarity: 1
+    Speed: 0.85
+    Accel: 0.8
+    Handling: 0.75
+    Mass: 5
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 8
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 0
+    Engine: 1
+    Ability: 0
+  - Id: clown
+    Name: Clown Car
+    Blurb: 'BALLOON BOMBS: drops balloons that blow up any cop who touches them.'
+    Model: 29
+    Price: 2200
+    Rarity: 1
+    Speed: 1
+    Accel: 1
+    Handling: 1.15
+    Mass: 1
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.8862745, g: 0.28235295, b: 0.23529412, a: 1}
+    Finish: 0
+    Engine: 0
+    Ability: 11
+  - Id: teleporter
+    Name: Blinker
+    Blurb: 'BLINK: teleports you a block ahead.'
+    Model: 25
+    Price: 2500
+    Rarity: 1
+    Speed: 1.02
+    Accel: 1
+    Handling: 1.1
+    Mass: 1.1
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.41568628, g: 0.24705882, b: 0.84705883, a: 1}
+    Finish: 3
+    Engine: 2
+    Ability: 8
+  - Id: icecar
+    Name: Frostbite
+    Blurb: 'ICE TRAIL: police behind you spin out.'
+    Model: 23
+    Price: 3000
+    Rarity: 1
+    Speed: 1.08
+    Accel: 1
+    Handling: 1.05
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.49803922, g: 0.84313726, b: 1, a: 1}
+    Finish: 3
+    Engine: 0
+    Ability: 6
+  - Id: firecar
+    Name: Hellfire
+    Blurb: 'FLAME TRAIL: a wall of fire that burns pursuers.'
+    Model: 24
+    Price: 3200
+    Rarity: 1
+    Speed: 1.12
+    Accel: 1.15
+    Handling: 0.95
+    Mass: 1.6
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.11372549, g: 0.12156863, b: 0.14901961, a: 1}
+    Finish: 0
+    Engine: 0
+    Ability: 7
+  - Id: rocket
+    Name: Rocket Car
+    Blurb: 'ROCKET: huge burst of speed. Rams wreck police.'
+    Model: 18
+    Price: 4000
+    Rarity: 2
+    Speed: 1.15
+    Accel: 1.2
+    Handling: 1.05
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.8862745, g: 0.28235295, b: 0.23529412, a: 1}
+    Finish: 2
+    Engine: 0
+    Ability: 1
+  - Id: monster
+    Name: Monster Truck
+    Blurb: 'Crushes cop cars. STOMP: shockwave throws them away.'
+    Model: 21
+    Price: 4500
+    Rarity: 2
+    Speed: 1
+    Accel: 1.05
+    Handling: 0.9
+    Mass: 3.5
+    Bulldozer: 0
+    Crusher: 1
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 5
+    HasPaint: 1
+    PaintColor: {r: 0.18431373, g: 0.7490196, b: 0.44313726, a: 1}
+    Finish: 0
+    Engine: 1
+    Ability: 4
+  - Id: hover
+    Name: Hover Car
+    Blurb: 'Floats over water. HOVER JUMP: leap over traffic.'
+    Model: 20
+    Price: 5000
+    Rarity: 2
+    Speed: 1.15
+    Accel: 1
+    Handling: 1.2
+    Mass: 1.1
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 1
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.9490196, g: 0.9490196, b: 0.9490196, a: 1}
+    Finish: 3
+    Engine: 2
+    Ability: 3
+  - Id: ghost
+    Name: Ghost Car
+    Blurb: 'CLOAK: turn invisible, pass through cars, lose the cops.'
+    Model: 22
+    Price: 5500
+    Rarity: 2
+    Speed: 1.08
+    Accel: 1
+    Handling: 1.05
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 4
+    HasPaint: 1
+    PaintColor: {r: 0.9098039, g: 0.9019608, b: 1, a: 1}
+    Finish: 3
+    Engine: 2
+    Ability: 5
+  - Id: transformer
+    Name: Transformer
+    Blurb: 'ARMOR UP: transforms into a battle car that wrecks police.'
+    Model: 26
+    Price: 6500
+    Rarity: 3
+    Speed: 1.15
+    Accel: 1.15
+    Handling: 1.05
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 4
+    HasPaint: 1
+    PaintColor: {r: 0.9490196, g: 0.6509804, b: 0.22745098, a: 1}
+    Finish: 2
+    Engine: 0
+    Ability: 9
+  - Id: skycar
+    Name: Sky Car
+    Blurb: 'FLY: wings unfold and you take to the sky.'
+    Model: 27
+    Price: 7500
+    Rarity: 3
+    Speed: 1.12
+    Accel: 1
+    Handling: 1.1
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.18431373, g: 0.65882355, b: 0.627451, a: 1}
+    Finish: 3
+    Engine: 0
+    Ability: 10
+  - Id: timemachine
+    Name: Time Machine
+    Blurb: 'TIME JUMP: slows time, opens a portal and jumps back 10 seconds.'
+    Model: 19
+    Price: 9000
+    Rarity: 3
+    Speed: 1.18
+    Accel: 1.1
+    Handling: 1.05
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.7882353, g: 0.81960785, b: 0.85882354, a: 1}
+    Finish: 0
+    Engine: 0
+    Ability: 2
+  - Id: donut
+    Name: Donut Wagon
+    Blurb: 'DONUT DECOY: throws a giant donut behind you. Cops stop to eat it.'
+    Model: 30
+    Price: 2800
+    Rarity: 1
+    Speed: 0.98
+    Accel: 1
+    Handling: 1.05
+    Mass: 1.4
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 1, g: 0.56078434, b: 0.78431374, a: 1}
+    Finish: 0
+    Engine: 1
+    Ability: 12
+  - Id: towtruck
+    Name: Hook & Haul
+    Blurb: 'WRECKING FLAIL: hooks a cop behind you and swings it into the others.'
+    Model: 31
+    Price: 4200
+    Rarity: 2
+    Speed: 1
+    Accel: 1.05
+    Handling: 0.95
+    Mass: 2.5
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 4
+    HasPaint: 1
+    PaintColor: {r: 0.9490196, g: 0.7607843, b: 0.1882353, a: 1}
+    Finish: 1
+    Engine: 1
+    Ability: 13
+  - Id: thunder
+    Name: Thunderhead
+    Blurb: 'CHAIN LIGHTNING: bolts jump from cop to cop, stunning and wrecking them.'
+    Model: 32
+    Price: 4800
+    Rarity: 2
+    Speed: 1.08
+    Accel: 1
+    Handling: 1.05
+    Mass: 1.2
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.105882354, g: 0.13725491, b: 0.2509804, a: 1}
+    Finish: 2
+    Engine: 2
+    Ability: 14
+  - Id: shrinker
+    Name: Mini-Mizer
+    Blurb: 'SHRINK RAY: shrinks the cops to toys. Drive over them to squish them!'
+    Model: 33
+    Price: 7200
+    Rarity: 3
+    Speed: 1.1
+    Accel: 1
+    Handling: 1.15
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.49803922, g: 0.8784314, b: 0.6901961, a: 1}
+    Finish: 3
+    Engine: 2
+    Ability: 15
+  - Id: disco
+    Name: Disco Van
+    Blurb: 'DISCO BALL: dazzles every cop within 30 m - they spin out and lose you.'
+    Model: 35
+    Price: 5200
+    Rarity: 2
+    Speed: 1
+    Accel: 1.05
+    Handling: 1
+    Mass: 1.4
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 4
+    HasPaint: 1
+    PaintColor: {r: 0.16470589, g: 0.11764706, b: 0.2901961, a: 1}
+    Finish: 3
+    Engine: 0
+    Ability: 16
+  - Id: mole
+    Name: Mole Drill
+    Blurb: 'BURROW: dives underground for 3 s - invisible, under everything - then bursts back up.'
+    Model: 36
+    Price: 7600
+    Rarity: 3
+    Speed: 0.95
+    Accel: 1
+    Handling: 0.95
+    Mass: 1.8
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 0
+    Hearts: 5
+    HasPaint: 1
+    PaintColor: {r: 0.84705883, g: 0.5411765, b: 0.11764706, a: 1}
+    Finish: 1
+    Engine: 1
+    Ability: 17
+  - Id: boat
+    Name: Speedboat
+    Blurb: Drives on water, and is faster there.
+    Model: 7
+    Price: 0
+    Rarity: 0
+    Speed: 1.05
+    Accel: 1
+    Handling: 1
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 1
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 1
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.12156863, g: 0.49803922, b: 0.81960785, a: 1}
+    Finish: 0
+    Engine: 5
+    Ability: 0
+  - Id: swatboat
+    Name: SWAT Boat
+    Blurb: 'Armoured police boat: tough, and rams other boats aside.'
+    Model: 28
+    Price: 0
+    Rarity: 0
+    Speed: 0.98
+    Accel: 1
+    Handling: 1
+    Mass: 2.4
+    Bulldozer: 0
+    Crusher: 1
+    Amphibious: 1
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 1
+    Hearts: 5
+    HasPaint: 1
+    PaintColor: {r: 0.11372549, g: 0.12156863, b: 0.14901961, a: 1}
+    Finish: 0
+    Engine: 5
+    Ability: 0
+  - Id: jet
+    Name: Jet
+    Blurb: 'Takes off as soon as you get in: fly over buildings and water. SHIFT boosts.'
+    Model: 8
+    Price: 0
+    Rarity: 0
+    Speed: 1.15
+    Accel: 1
+    Handling: 1
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 1
+    FlightDrain: 1
+    MapOnly: 1
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.84705883, g: 0.19607843, b: 0.22745098, a: 1}
+    Finish: 0
+    Engine: 3
+    Ability: 0
+  - Id: ufo
+    Name: UFO
+    Blurb: Flies as soon as you get in, with very sharp turns.
+    Model: 9
+    Price: 0
+    Rarity: 0
+    Speed: 1.2
+    Accel: 1
+    Handling: 1.3
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 1
+    FlightDrain: 0.5
+    MapOnly: 1
+    Hearts: 3
+    HasPaint: 1
+    PaintColor: {r: 0.47843137, g: 0.24705882, b: 0.8784314, a: 1}
+    Finish: 0
+    Engine: 2
+    Ability: 0
+  - Id: motorbike
+    Name: Motorbike
+    Blurb: Fastest thing on two wheels, and it leans into the bends. One big crash and you're off.
+    Model: 34
+    Price: 0
+    Rarity: 0
+    Speed: 1.25
+    Accel: 1.3
+    Handling: 1.35
+    Mass: 0.5
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 0
+    FlightDrain: 1
+    MapOnly: 1
+    Hearts: 1
+    HasPaint: 1
+    PaintColor: {r: 0.8784314, g: 0.3137255, b: 0.23529412, a: 1}
+    Finish: 0
+    Engine: 0
+    Ability: 0
+  - Id: heli
+    Name: Helicopter
+    Blurb: Lifts off as soon as you get in and flies over the city. SHIFT boosts.
+    Model: 13
+    Price: 0
+    Rarity: 0
+    Speed: 1.1
+    Accel: 1
+    Handling: 1.2
+    Mass: 1.3
+    Bulldozer: 0
+    Crusher: 0
+    Amphibious: 0
+    CanFly: 1
+    FlightDrain: 0.6
+    MapOnly: 1
+    Hearts: 3
+    HasPaint: 0
+    PaintColor: {r: 1, g: 1, b: 1, a: 1}
+    Finish: 0
+    Engine: 4
+    Ability: 0
+  skins:
+  - Id: blue
+    Name: Classic Blue
+    Perk: No perk
+    Rarity: 0
+    Body: {r: 0.18431373, g: 0.37254903, b: 0.8156863, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1
+    Hat: 0
+    HatColor: {r: 0, g: 0, b: 0, a: 0}
+    Hair: 0
+    Glasses: 0
+    Backpack: 0
+    Power: 0
+  - Id: cherry
+    Name: Cherry Red
+    Perk: +5% speed
+    Rarity: 0
+    Body: {r: 0.84705883, g: 0.19607843, b: 0.22745098, a: 1}
+    Speed: 1.05
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1
+    Hat: 1
+    HatColor: {r: 1, g: 1, b: 1, a: 1}
+    Hair: 0
+    Glasses: 0
+    Backpack: 0
+    Power: 0
+  - Id: lime
+    Name: Lime
+    Perk: +10% cash
+    Rarity: 0
+    Body: {r: 0.56078434, g: 0.81960785, b: 0.30980393, a: 1}
+    Speed: 1
+    Coins: 1.1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1
+    Hat: 2
+    HatColor: {r: 0.18039216, g: 0.41960785, b: 0.1882353, a: 1}
+    Hair: 0
+    Glasses: 0
+    Backpack: 1
+    Power: 0
+  - Id: midnight
+    Name: Midnight
+    Perk: +15% harder to bust
+    Rarity: 0
+    Body: {r: 0.16862746, g: 0.18039216, b: 0.2901961, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1.15
+    Run: 1
+    Hat: 0
+    HatColor: {r: 0, g: 0, b: 0, a: 0}
+    Hair: 2
+    Glasses: 1
+    Backpack: 0
+    Power: 0
+  - Id: sprinter
+    Name: Sprinter
+    Perk: +20% run speed
+    Rarity: 0
+    Body: {r: 0.9490196, g: 0.9490196, b: 0.9490196, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1.2
+    Hat: 5
+    HatColor: {r: 0.8784314, g: 0.3137255, b: 0.23529412, a: 1}
+    Hair: 1
+    Glasses: 0
+    Backpack: 0
+    Power: 0
+  - Id: gold
+    Name: Gold Rush
+    Perk: +25% cash, cash magnet on foot
+    Rarity: 1
+    Body: {r: 0.9098039, g: 0.7254902, b: 0.13725491, a: 1}
+    Speed: 1
+    Coins: 1.25
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1
+    Hat: 0
+    HatColor: {r: 0, g: 0, b: 0, a: 0}
+    Hair: 0
+    Glasses: 1
+    Backpack: 0
+    Power: 4
+  - Id: flame
+    Name: Flame
+    Perk: +50% nitro refill, dash on foot
+    Rarity: 1
+    Body: {r: 0.9490196, g: 0.4, b: 0.16862746, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1.5
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1
+    Hat: 0
+    HatColor: {r: 0, g: 0, b: 0, a: 0}
+    Hair: 1
+    Glasses: 0
+    Backpack: 0
+    Power: 1
+  - Id: mint
+    Name: Mint
+    Perk: +15% handling, shield on foot
+    Rarity: 1
+    Body: {r: 0.37254903, g: 0.827451, b: 0.70980394, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1.15
+    BustTime: 1
+    Run: 1
+    Hat: 1
+    HatColor: {r: 0.18431373, g: 0.65882355, b: 0.5411765, a: 1}
+    Hair: 0
+    Glasses: 0
+    Backpack: 0
+    Power: 3
+  - Id: trackstar
+    Name: Track Star
+    Perk: +35% run, dash on foot
+    Rarity: 1
+    Body: {r: 0.18431373, g: 0.7490196, b: 0.44313726, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1.35
+    Hat: 5
+    HatColor: {r: 1, g: 1, b: 1, a: 1}
+    Hair: 0
+    Glasses: 0
+    Backpack: 0
+    Power: 1
+  - Id: chrome
+    Name: Chrome
+    Perk: +12% speed, shield on foot
+    Rarity: 2
+    Body: {r: 0.7882353, g: 0.81960785, b: 0.85882354, a: 1}
+    Speed: 1.12
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1
+    Hat: 3
+    HatColor: {r: 0.54901963, g: 0.41568628, b: 0.26666668, a: 1}
+    Hair: 0
+    Glasses: 1
+    Backpack: 0
+    Power: 3
+  - Id: ghost
+    Name: Ghost
+    Perk: +40% bust, disguise on foot
+    Rarity: 2
+    Body: {r: 0.92941177, g: 0.9372549, b: 0.96862745, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1.4
+    Run: 1
+    Hat: 2
+    HatColor: {r: 1, g: 1, b: 1, a: 1}
+    Hair: 0
+    Glasses: 0
+    Backpack: 0
+    Power: 5
+  - Id: ninja
+    Name: Ninja
+    Perk: +30% run, +25% bust, smoke bomb
+    Rarity: 2
+    Body: {r: 0.11372549, g: 0.12156863, b: 0.14901961, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1.25
+    Run: 1.3
+    Hat: 5
+    HatColor: {r: 0.7529412, g: 0.22352941, b: 0.16862746, a: 1}
+    Hair: 1
+    Glasses: 0
+    Backpack: 0
+    Power: 2
+  - Id: neon
+    Name: Neon
+    Perk: +50% nitro, dash on foot
+    Rarity: 3
+    Body: {r: 1, g: 0.24705882, b: 0.8235294, a: 1}
+    Speed: 1
+    Coins: 1
+    NitroRegen: 1.5
+    NitroDuration: 1.5
+    Handling: 1
+    BustTime: 1
+    Run: 1
+    Hat: 0
+    HatColor: {r: 0, g: 0, b: 0, a: 0}
+    Hair: 3
+    Glasses: 1
+    Backpack: 0
+    Power: 1
+  - Id: royal
+    Name: Royal
+    Perk: +15% speed, +25% cash, cash magnet
+    Rarity: 3
+    Body: {r: 0.47843137, g: 0.24705882, b: 0.8784314, a: 1}
+    Speed: 1.15
+    Coins: 1.25
+    NitroRegen: 1
+    NitroDuration: 1
+    Handling: 1
+    BustTime: 1
+    Run: 1
+    Hat: 4
+    HatColor: {r: 0, g: 0, b: 0, a: 0}
+    Hair: 0
+    Glasses: 0
+    Backpack: 0
+    Power: 4
+  quests:
+  - Type: 0
+    Format: Survive {0} seconds in one run
+    BaseTarget: 45
+    Step: 15
+    BaseReward: 150
+  - Type: 1
+    Format: Grab {0} cash stacks in one run
+    BaseTarget: 6
+    Step: 2
+    BaseReward: 150
+  - Type: 2
+    Format: Wreck {0} police cars in one run
+    BaseTarget: 3
+    Step: 1
+    BaseReward: 200
+  - Type: 3
+    Format: Reach {0} wanted stars
+    BaseTarget: 2
+    Step: 1
+    BaseReward: 200
+  - Type: 4
+    Format: Use nitro for {0} seconds in one run
+    BaseTarget: 6
+    Step: 3
+    BaseReward: 120
+  - Type: 5
+    Format: Drive {0} m in one run
+    BaseTarget: 800
+    Step: 300
+    BaseReward: 150
+  - Type: 6
+    Format: Smash {0} street objects in one run
+    BaseTarget: 8
+    Step: 4
+    BaseReward: 150
+  - Type: 7
+    Format: Hit {0} jump ramps in one run
+    BaseTarget: 2
+    Step: 1
+    BaseReward: 200
+  - Type: 8
+    Format: Lose the police {0} times in one run
+    BaseTarget: 1
+    Step: 1
+    BaseReward: 250
+  - Type: 9
+    Format: Score {0} drift points in one run
+    BaseTarget: 500
+    Step: 250
+    BaseReward: 175
+  - Type: 10
+    Format: Pull off {0} bank jobs in one run
+    BaseTarget: 1
+    Step: 1
+    BaseReward: 300

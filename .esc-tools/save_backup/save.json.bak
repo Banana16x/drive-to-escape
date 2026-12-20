@@ -1,0 +1,74 @@
+{
+    "version": 4,
+    "bestScore": 5121,
+    "cash": 2630,
+    "ownedVehicles": [
+        "racer"
+    ],
+    "ownedSkins": [
+        "blue",
+        "lime",
+        "mint",
+        "cherry"
+    ],
+    "vehicle": "racer",
+    "skin": "mint",
+    "quests": [
+        {
+            "def": 7,
+            "target": 2,
+            "reward": 200
+        },
+        {
+            "def": 1,
+            "target": 15,
+            "reward": 150
+        },
+        {
+            "def": 8,
+            "target": 1,
+            "reward": 250
+        }
+    ],
+    "questsCompleted": 2,
+    "runs": 8,
+    "totalWrecks": 57,
+    "totalCashEarned": 875,
+    "evades": 0,
+    "jumps": 0,
+    "smashed": 8,
+    "totalDistance": 8826.0625,
+    "bestTime": 134.89755249023438,
+    "topSpeedKmh": 242.72511291503906,
+    "bestStars": 19,
+    "achievements": [
+        "first_run",
+        "survive_120",
+        "stars_10",
+        "wrecks_10"
+    ],
+    "lastDaily": "2026-12-03",
+    "dailyStreak": 1,
+    "modeBests": [
+        {
+            "mode": "classic",
+            "best": 5121,
+            "medal": 2
+        }
+    ],
+    "dailyChallengeDate": "",
+    "dailyChallengeStreak": 0,
+    "dailyChallengesWon": 0,
+    "freeSpins": 0,
+    "dailyBestDate": "",
+    "dailyBest": 0,
+    "level": 4,
+    "xp": 70,
+    "mastery": [
+        {
+            "id": "racer",
+            "xp": 6,
+            "tier": 0
+        }
+    ]
+}

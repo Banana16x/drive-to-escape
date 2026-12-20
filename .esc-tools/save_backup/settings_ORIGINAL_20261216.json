@@ -1,0 +1,16 @@
+{
+    "preset": 2,
+    "screenMode": 1,
+    "width": 0,
+    "height": 0,
+    "version": 2,
+    "vsync": false,
+    "fpsLimit": 240,
+    "motionBlur": false,
+    "timeOfDay": 0,
+    "weather": 0,
+    "manualDrive": true,
+    "masterVolume": 0.800000011920929,
+    "musicVolume": 0.5,
+    "effectsVolume": 0.8999999761581421
+}
